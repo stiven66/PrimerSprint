@@ -1,98 +1,184 @@
-<p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
-</p>
+📝 Task Manager API
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
+API RESTful desarrollada con NestJS, TypeScript y PostgreSQL/SQLite para gestionar tareas personales con autenticación JWT, validaciones, documentación Swagger y pruebas automatizadas.
 
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
-<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
-</p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
-## Description
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
-## Project setup
+🚀 Características
 
-```bash
-$ npm install
-```
+    Registro e inicio de sesión con JWT
 
-## Compile and run the project
+    CRUD completo de tareas
 
-```bash
-# development
-$ npm run start
+    Validaciones con DTOs (class-validator)
 
-# watch mode
-$ npm run start:dev
+    Paginación en listado de tareas
 
-# production mode
-$ npm run start:prod
-```
+    Protección de rutas con JwtAuthGuard
 
-## Run tests
+    Documentación Swagger en /api
 
-```bash
-# unit tests
-$ npm run test
+    Persistencia con TypeORM (PostgreSQL o SQLite)
 
-# e2e tests
-$ npm run test:e2e
+    Pruebas unitarias y e2e con Jest
 
-# test coverage
-$ npm run test:cov
-```
 
-## Deployment
 
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
 
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
 
-```bash
-$ npm install -g @nestjs/mau
-$ mau deploy
-```
+📦 Requisitos
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+Nodejs (v18 o superior)
 
-## Resources
+npm (v9 o superior)
 
-Check out a few resources that may come in handy when working with NestJS:
+Git
 
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
 
-## Support
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
 
-## Stay in touch
+⚙️ Instalación
 
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+1. Instalar Nest CLI
 
-## License
+npm install -g @nestjs/cli
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+2. Clonar el repositorio
+
+git clone https://github.com/tu-usuario/task-manager-api.git
+cd task-manager-api
+
+3. Instalar dependencias
+
+npm install
+
+
+
+
+🧱 Estructura del Proyecto
+
+
+src/
+├── auth/              # Módulo de autenticación (registro, login, JWT)
+├── users/             # Módulo de usuarios
+├── tasks/             # Módulo de tareas (CRUD)
+├── main.ts            # Punto de entrada
+├── app.module.ts      # Módulo raíz
+test/                  # Pruebas e2e
+
+
+
+
+🛠️ Librerías utilizadas
+
+# NestJS y utilidades
+npm install @nestjs/common @nestjs/core @nestjs/platform-express @nestjs/config
+
+# Base de datos y ORM
+npm install @nestjs/typeorm typeorm pg sqlite3
+
+# Autenticación
+npm install @nestjs/jwt passport-jwt passport bcrypt
+npm install --save-dev @types/passport-jwt @types/bcrypt
+
+# Validación
+npm install class-validator class-transformer
+
+# Documentación Swagger
+npm install @nestjs/swagger swagger-ui-express
+
+# Testing
+npm install --save-dev jest @nestjs/testing ts-jest supertest @types/jest @types/supertest
+
+
+
+
+⚙️ Configuración de la base de datos
+
+Por defecto, el proyecto usa SQLite para desarrollo. Puedes cambiar a PostgreSQL editando TypeOrmModule.forRoot() en app.module.ts.
+
+TypeOrmModule.forRoot({
+  type: 'sqlite', // Cambia a 'postgres' si usas PostgreSQL
+  database: 'db.sqlite', // O usa 'postgres' y configura host, port, username, password, database
+  entities: [User, Task],
+  synchronize: true,
+}),
+
+
+
+
+▶️ Ejecutar el proyecto
+
+npm run start:dev
+
+La API estará disponible en:
+
+http://localhost:3000
+
+La documentación Swagger estará en:
+
+http://localhost:3000/api
+
+
+
+
+
+🔐 Endpoints principales
+
+Método	 Ruta	              Descripción
+POST	   /auth/register	     Registro de usuario
+POST	   /auth/login         Login y obtención de token JWT
+GET	   /tasks	           Listar tareas (paginadas)
+POST	   /tasks	           Crear nueva tarea
+GET	   /tasks/:id	        Ver detalle de tarea
+PATCH	   /tasks/:id	        Actualizar tarea
+DELETE	/tasks/:id	        Eliminar tarea
+
+
+
+
+
+🧪 Ejecutar pruebas
+
+Pruebas unitarias:
+
+npm run test
+
+
+Pruebas end-to-end (e2e):
+
+npm run test:e2e
+
+
+
+### Variables de Entorno
+
+Crear archivo `.env` en la raíz:
+
+```env
+# Database
+DB_HOST=localhost
+DB_PORT=5432
+DB_USERNAME=postgres
+DB_PASSWORD=tu_password
+DB_DATABASE=task_manager
+
+# JWT
+JWT_SECRET=tu_secret_super_seguro
+JWT_EXPIRATION=1d
+
+# App
+PORT=3000
+NODE_ENV=development
+
+`
+
+
+Proyecto hecho por Steven Hidalgo Sanchez.
+Clan Linus.
+
+
+
+
+
